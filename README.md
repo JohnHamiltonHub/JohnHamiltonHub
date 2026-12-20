@@ -1,16 +1,17 @@
-## Hi there 👋
+# Good evening, I'm JohnHamiltonHub 🏔️
 
-<!--
-**JohnHamiltonHub/JohnHamiltonHub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Technical writer. Small tools, big plans.
 
-Here are some ideas to get you started:
+**What are you working on right now?**
+Learning Rust and C#; Exploring APIs; Building a game prototype.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you work with?**
+Kotlin & Android, Python & FastAPI, Python & Flask, Julia, Elixir, OCaml, Haskell.
+
+**Which languages do you speak?**
+Native Arabic, conversational Polish.
+
+**What do you do?**
+I'm a technical writer. Probably debugging something. Based in Madison USA.
+
+_Have a good one!_
